@@ -22,6 +22,4 @@
 5. Копирует `modpack_patches` (exe и патчи GAMMA) в Anomaly. Лаунчер 8.6 этого не делает, без этого игра падает на `Can't open section 'head_damage_017'`. Родные exe сохраняются в `_tools\anomaly_bin_vanilla`.
 6. Выключает в MCM-значениях GAMMA полупрозрачный корпус 3D-прицелов (`3d_scopes/scope_settings/shader_switcher = false`).
 
-Шаги можно продолжать с места остановки (`installer_state.txt`), журнал пишется в `installer.log`.
-
 После установки: запустить Mod Organizer → «Anomaly (DX11)» → Run.
