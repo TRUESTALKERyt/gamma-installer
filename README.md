@@ -23,3 +23,31 @@
 6. Выключает в MCM-значениях GAMMA полупрозрачный корпус 3D-прицелов (`3d_scopes/scope_settings/shader_switcher = false`).
 
 После установки: запустить Mod Organizer → «Anomaly (DX11)» → Run.
+
+---
+
+# GAMMA Installer (English)
+
+A simple installer for the original S.T.A.L.K.E.R. G.A.M.M.A. modpack.
+
+Installs the original modpack by the [official guide](https://github.com/Grokitach/Stalker_GAMMA/wiki/Installing-GAMMA), changing nothing except steps 5 and 6 below. The installer window is in Russian for now.
+
+## Download and run
+
+1. Open [Releases](https://github.com/TRUESTALKERyt/gamma-installer/releases/latest) and download `gamma-installer-vX.Y.zip`.
+2. Unpack it into any folder (don't run it from inside the archive).
+3. Run `Установить GAMMA.cmd` (Install GAMMA). If Windows SmartScreen warns, choose «More info» → «Run anyway».
+4. Pick a drive. GAMMA goes to `<drive>:\STALKER GAMMA`. About 150 GB of free space is needed.
+
+When the ModDB and Mediafire pages open, press «Download» on them. Both sites are behind a Cloudflare check, so the browser downloads the archives. The installer then finds the files by itself and carries on.
+
+## What it does
+
+1. Downloads the original Anomaly 1.5.3 and GAMMA RC3 archives. You press just two buttons on two websites.
+2. Checks SHA256. The GAMMA hash comes from the Mediafire API, with fallback values.
+3. Unpacks Anomaly and GAMMA and makes the first Anomaly run.
+4. Drives the G.A.M.M.A. Launcher: First Install Initialization and Install / Update GAMMA.
+5. Copies `modpack_patches` (GAMMA exes and patches) into Anomaly. Launcher 8.6 doesn't do it, and without it the game crashes with `Can't open section 'head_damage_017'`. The original exes are kept in `_tools\anomaly_bin_vanilla`.
+6. Turns off the translucent 3D scope body in GAMMA's MCM values (`3d_scopes/scope_settings/shader_switcher = false`).
+
+After install: open Mod Organizer → «Anomaly (DX11)» → Run.
