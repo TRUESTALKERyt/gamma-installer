@@ -1,5 +1,13 @@
 # GAMMA Installer
 
+<p align="center">
+  <img src="images/banner.jpg" alt="GAMMA Easy Installer" width="100%">
+</p>
+<p align="center">
+  <img src="images/art1.jpg" alt="G.A.M.M.A." width="49%">
+  <img src="images/art2.jpg" alt="G.A.M.M.A." width="49%">
+</p>
+
 Простой установщик оригинальной сборки G.A.M.M.A.
 
 Устанавливает оригинальную сборку по [официальной инструкции](https://github.com/Grokitach/Stalker_GAMMA/wiki/Installing-GAMMA), ничего не меняя, кроме пунктов 5 и 6 ниже.
