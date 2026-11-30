@@ -1,11 +1,7 @@
 # GAMMA Installer
 
 <p align="center">
-  <img src="images/banner.jpg" alt="GAMMA Easy Installer" width="100%">
-</p>
-<p align="center">
-  <img src="images/art1.jpg" alt="G.A.M.M.A." width="49%">
-  <img src="images/art2.jpg" alt="G.A.M.M.A." width="49%">
+  <img src="images/installer.jpg" alt="GAMMA Easy Installer" width="100%">
 </p>
 
 Простой установщик оригинальной сборки G.A.M.M.A.
