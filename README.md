@@ -14,7 +14,7 @@
 
 1. Откройте [Releases](https://github.com/TRUESTALKERyt/gamma-installer/releases/latest) и скачайте `gamma-installer-vX.Y.zip`.
 2. Распакуйте архив в любую папку (не запускайте прямо из архива).
-3. Запустите `Установить GAMMA.cmd`. Если Windows SmartScreen предупредит — «Подробнее» → «Выполнить в любом случае».
+3. Запустите `Установить GAMMA.cmd` (или `Install GAMMA.cmd` — это тот же установщик). Язык окна переключается флагами справа вверху. Если Windows SmartScreen предупредит — «Подробнее» → «Выполнить в любом случае».
 4. Выберите диск. Установка идёт в `<диск>:\STALKER GAMMA`. Необходимо ~ 150гб свободного места
 
 Когда откроются страницы ModDB и Mediafire, нажмите на них «Download» — сайты закрыты проверкой Cloudflare, поэтому скачивание архивов идёт через браузер. Дальше установщик сам найдёт файлы и продолжит.
@@ -36,7 +36,7 @@
 
 A simple installer for the original S.T.A.L.K.E.R. G.A.M.M.A. modpack.
 
-Installs the original modpack by the [official guide](https://github.com/Grokitach/Stalker_GAMMA/wiki/Installing-GAMMA), changing nothing except steps 5 and 6 below. The installer window is in Russian for now.
+Installs the original modpack by the [official guide](https://github.com/Grokitach/Stalker_GAMMA/wiki/Installing-GAMMA), changing nothing except steps 5 and 6 below. The window is in English and Russian — switch with the flags at the top right.
 
 ## Requirements
 
@@ -48,7 +48,7 @@ Installs the original modpack by the [official guide](https://github.com/Grokita
 
 1. Open [Releases](https://github.com/TRUESTALKERyt/gamma-installer/releases/latest) and download `gamma-installer-vX.Y.zip`.
 2. Unpack it into any folder (don't run it from inside the archive).
-3. Run `Установить GAMMA.cmd` (Install GAMMA). If Windows SmartScreen warns, choose «More info» → «Run anyway».
+3. Run `Install GAMMA.cmd` (or `Установить GAMMA.cmd` — the same installer). If Windows SmartScreen warns, choose «More info» → «Run anyway».
 4. Pick a drive. GAMMA goes to `<drive>:\STALKER GAMMA`. About 150 GB of free space is needed.
 
 When the ModDB and Mediafire pages open, press «Download» on them. Both sites are behind a Cloudflare check, so the browser downloads the archives. The installer then finds the files by itself and carries on.
