@@ -34,7 +34,7 @@
 
 # GAMMA Installer (English)
 
-A simple installer for the original S.T.A.L.K.E.R. G.A.M.M.A. modpack.
+An Easy installer for the original S.T.A.L.K.E.R. G.A.M.M.A. modpack.
 
 Installs the original modpack by the [official guide](https://github.com/Grokitach/Stalker_GAMMA/wiki/Installing-GAMMA), changing nothing except steps 5 and 6 below. The window is in English and Russian — switch with the flags at the top right.
 
