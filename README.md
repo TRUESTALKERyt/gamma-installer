@@ -4,6 +4,12 @@
 
 Устанавливает оригинальную сборку по [официальной инструкции](https://github.com/Grokitach/Stalker_GAMMA/wiki/Installing-GAMMA), ничего не меняя, кроме пунктов 5 и 6 ниже.
 
+## Требования
+
+- Windows 10 или 11 (64-бит). Ничего ставить заранее не нужно: .NET Framework 3.5, Visual C++ x64 и DirectX установщик поставит сам.
+- Права администратора (окно попросит их при запуске) и интернет.
+- Около 150 ГБ свободного места на выбранном диске.
+
 ## Как скачать и запустить
 
 1. Откройте [Releases](https://github.com/TRUESTALKERyt/gamma-installer/releases/latest) и скачайте `gamma-installer-vX.Y.zip`.
@@ -31,6 +37,12 @@
 A simple installer for the original S.T.A.L.K.E.R. G.A.M.M.A. modpack.
 
 Installs the original modpack by the [official guide](https://github.com/Grokitach/Stalker_GAMMA/wiki/Installing-GAMMA), changing nothing except steps 5 and 6 below. The installer window is in Russian for now.
+
+## Requirements
+
+- Windows 10 or 11 (64-bit). Nothing to install beforehand: the installer sets up .NET Framework 3.5, Visual C++ x64 and DirectX by itself.
+- Administrator rights (the window asks for them at start) and an internet connection.
+- About 150 GB free on the chosen drive.
 
 ## Download and run
 

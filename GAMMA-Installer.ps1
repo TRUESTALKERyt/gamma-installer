@@ -312,10 +312,24 @@ $worker = {
                 catch { Log "Защитник Windows: исключение не добавлено ($($_.Exception.Message))" }
             }
             $S.Detail = 'Проверка .NET Framework 3.5'
-            if ((Get-WindowsOptionalFeature -Online -FeatureName NetFx3).State -ne 'Enabled') {
+            $netFail = { param($why)
+                Log ".NET Framework 3.5: $why"
+                throw (".NET Framework 3.5 не включился, а он нужен лаунчеру GAMMA.`n`n" +
+                       "Обычно так бывает, когда выключен Центр обновления Windows или стоит урезанная сборка Windows.`n`n" +
+                       "Что сделать:`n" +
+                       "1. Включите Центр обновления Windows и запустите установщик снова — он продолжит с этого места.`n" +
+                       "2. Или включите вручную: Пуск → «Включение или отключение компонентов Windows» → отметьте «.NET Framework 3.5» → ОК, потом снова запустите установщик.`n`n" +
+                       "Причина: $why")
+            }
+            try { $nf = (Get-WindowsOptionalFeature -Online -FeatureName NetFx3).State }
+            catch { & $netFail $_.Exception.Message }
+            if ($nf -ne 'Enabled') {
                 $S.Detail = 'Включение .NET Framework 3.5 через Центр обновления (может занять несколько минут)'
                 Log $S.Detail
-                Enable-WindowsOptionalFeature -Online -FeatureName NetFx3 -All -NoRestart | Out-Null
+                try { Enable-WindowsOptionalFeature -Online -FeatureName NetFx3 -All -NoRestart | Out-Null }
+                catch { & $netFail $_.Exception.Message }
+                if ((Get-WindowsOptionalFeature -Online -FeatureName NetFx3).State -ne 'Enabled') { & $netFail 'компонент так и остался выключен' }
+                Log '.NET Framework 3.5 включён'
             } else { Log '.NET Framework 3.5 уже включён' }
             Set-Step 35
 
